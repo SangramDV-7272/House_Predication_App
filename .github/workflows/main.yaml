@@ -42,7 +42,7 @@ jobs:
 
           # (Optional, default: "Dockerfile")
           # Dockerfile name.
-          dockerfile_name: Dockerfile
+          dockerfile_name: dockerfile # change this if your dockerfile has a different name.
 
           # (Optional, default: "")
           # Additional options of docker build command.
