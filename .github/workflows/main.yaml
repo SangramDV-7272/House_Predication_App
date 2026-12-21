@@ -29,8 +29,10 @@ jobs:
         env:
           HEROKU_APP_NAME: ${{ secrets.HEROKU_APP_NAME }}
         run: |
-          docker build \
+          docker buildx build \
             --platform linux/amd64 \
+            --provenance=false \
+            --load \
             --no-cache \
             -f dockerfile \
             -t registry.heroku.com/$HEROKU_APP_NAME/web .
